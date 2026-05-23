@@ -1,0 +1,42 @@
+---
+title: "Deployment friction is a reliability problem"
+date: "2026-05-15"
+tags: ["operations", "CI/CD", "reliability"]
+summary: "When deployments are painful, teams deploy less often. When teams deploy less often, each deployment carries more risk. The cycle compounds."
+---
+
+When deployments are painful, teams deploy less often. When teams deploy less often, each deployment carries more risk. More changes per release means more surface area for failure. The cycle compounds.
+
+## The pattern
+
+Most deployment friction starts small:
+
+- A manual step that "only takes a minute"
+- A config file that needs to be updated by hand
+- A verification step that requires SSH access
+- An approval gate that blocks on a single person's calendar
+
+Each one is individually reasonable. Together they create a system where deploying is an event rather than a routine.
+
+```bash
+# This should be boring
+git push origin main
+# ...deployment happens automatically
+# ...monitoring confirms health
+# ...done
+```
+
+When deployment is boring, teams deploy more often. Smaller changes. Less risk per release. Faster feedback loops. Better operational outcomes.
+
+## What actually helps
+
+The fix is rarely a new tool. It's usually:
+
+1. **Codifying the manual steps** — turning tribal knowledge into automation
+2. **Removing unnecessary gates** — distinguishing real safety checks from organizational theater
+3. **Making rollback trivial** — reducing the cost of failure removes the fear of deployment
+4. **Investing in confidence** — automated verification that catches real problems
+
+The goal is not "faster deploys" as a metric. The goal is removing friction that accumulates risk.
+
+Operationally reliable beats theoretically elegant.

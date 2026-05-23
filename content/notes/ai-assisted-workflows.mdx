@@ -1,0 +1,49 @@
+---
+title: "AI-assisted workflows that actually help"
+date: "2026-04-28"
+tags: ["AI", "automation", "workflows"]
+summary: "The useful applications of AI in engineering are quieter than the marketing suggests. Most of the value is in reducing repetitive cognitive work, not replacing judgment."
+---
+
+The useful applications of AI in engineering are quieter than the marketing suggests.
+
+Most of the value is in reducing repetitive cognitive work — not replacing judgment, not "autonomous coding," not whatever the latest fundraising narrative requires.
+
+## Where it actually helps
+
+In practice, the most durable AI-assisted workflows look like:
+
+- **Code review triage** — surfacing likely problem areas before human review
+- **Test generation** — creating initial test scaffolding for existing code
+- **Documentation** — generating first drafts from code and commit history
+- **Log analysis** — pattern recognition across operational noise
+- **Migration assistance** — mechanical refactoring at scale
+
+None of these are revolutionary. All of them save real time.
+
+## Where it doesn't
+
+AI struggles with the things that make engineering hard:
+
+- Understanding operational context
+- Making tradeoff decisions under constraints
+- Knowing what *not* to build
+- Recognizing when a "simple" change has systemic implications
+
+```typescript
+// AI can write this function
+function processOrder(order: Order): Result {
+  // ...
+}
+
+// AI cannot tell you whether this function
+// should exist in the first place
+```
+
+## The pragmatic approach
+
+Use AI as a tool in an existing workflow. Not as a product looking for a problem.
+
+The best AI-assisted engineering feels invisible — like a good linter or a fast test suite. It reduces friction without introducing new complexity.
+
+The worst AI-assisted engineering feels like a demo.

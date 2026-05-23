@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+ARCHIVE
+DOCS
+*.md
+!README.md
+.env*
+.dockerignore
+Dockerfile
+docker-compose.yml
